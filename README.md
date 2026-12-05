@@ -385,8 +385,8 @@ Esses itens representam possibilidades futuras, não necessariamente funcionalid
 
 ---
 
-\<p align="center">   Desenvolvido como um projeto de tecnologia assistiva, unindo desenvolvimento web e sistemas embarcados. \</p>
+   Desenvolvido como um projeto de tecnologia assistiva, unindo desenvolvimento web e sistemas embarcados. 
 
-\<p align="center">   \<strong>Cogniflux — tecnologia e interação a serviço do cuidado.\</strong> \</p>
+    Cogniflux — tecnologia e interação a serviço do cuidado.
 
 > **Aviso:** o Cogniflux possui finalidade de apoio tecnológico e estimulação cognitiva. Não é um dispositivo médico, não realiza diagnóstico e não substitui acompanhamento profissional ou tratamento de saúde.
