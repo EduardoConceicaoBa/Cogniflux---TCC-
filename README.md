@@ -1,5 +1,4 @@
-::: {align="center"}
-`<img src="icons/logo.jpg" alt="Logo Cogniflux" width="180">`{=html}
+![Logo Cogniflux](icons/logo.jpg)
 
 # Cogniflux
 
@@ -13,28 +12,28 @@ ESP32**
 [![JavaScript](https://img.shields.io/badge/JavaScript-Lógica-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 [![ESP32](https://img.shields.io/badge/Hardware-ESP32-E7352C?logo=espressif&logoColor=white)](https://www.espressif.com/)
 [![WebSocket](https://img.shields.io/badge/Comunicação-WebSocket-4353FF)](https://developer.mozilla.org/pt-BR/docs/Web/API/WebSocket)
-:::
+
 
 ------------------------------------------------------------------------
 
 ## Sumário
 
--   [Sobre o projeto](#-sobre-o-projeto)
--   [Problema e proposta](#-problema-e-proposta)
--   [Objetivos](#-objetivos)
--   [Visão geral do funcionamento](#-visão-geral-do-funcionamento)
--   [Funcionalidades](#-funcionalidades)
--   [Atividades cognitivas](#-atividades-cognitivas)
--   [Adaptação de dificuldade](#-adaptação-de-dificuldade)
--   [Integração com ESP32](#-integração-com-esp32)
--   [Arquitetura do sistema](#-arquitetura-do-sistema)
--   [Tecnologias](#-tecnologias)
--   [Estrutura do repositório](#-estrutura-do-repositório)
--   [Execução local](#-execução-local)
--   [Configurações conhecidas](#-configurações-conhecidas)
--   [Escopo e limitações](#-escopo-e-limitações)
--   [Possíveis evoluções](#-possíveis-evoluções)
--   [Créditos](#-créditos)
+- [Sobre o projeto](#-sobre-o-projeto)
+- [Problema e proposta](#-problema-e-proposta)
+- [Objetivos](#-objetivos)
+- [Visão geral do funcionamento](#-visão-geral-do-funcionamento)
+- [Funcionalidades](#-funcionalidades)
+- [Atividades cognitivas](#-atividades-cognitivas)
+- [Adaptação de dificuldade](#-adaptação-de-dificuldade)
+- [Integração com ESP32](#-integração-com-esp32)
+- [Arquitetura do sistema](#-arquitetura-do-sistema)
+- [Tecnologias](#-tecnologias)
+- [Estrutura do repositório](#-estrutura-do-repositório)
+- [Execução local](#-execução-local)
+- [Configurações conhecidas](#-configurações-conhecidas)
+- [Escopo e limitações](#-escopo-e-limitações)
+- [Possíveis evoluções](#-possíveis-evoluções)
+- [Créditos](#-créditos)
 
 ------------------------------------------------------------------------
 
@@ -46,7 +45,7 @@ experiência digital interativa com atividades que buscam estimular
 diferentes habilidades cognitivas de pessoas com Alzheimer.
 
 A solução foi concebida como um **totem interativo**, combinando uma
-aplicação web --- executada em uma tela, como a de um tablet --- com
+aplicação web — executada em uma tela, como a de um tablet — com
 controles físicos conectados a um microcontrolador **ESP32**.
 
 A aplicação reúne atividades com diferentes dinâmicas, organizadas em
@@ -67,13 +66,12 @@ organizadas e uma forma alternativa de interação.
 
 A proposta do Cogniflux é:
 
--   reunir diferentes atividades em uma única interface;
--   oferecer uma navegação simples e centralizada;
--   permitir interação por tela e por controles físicos;
--   ajustar gradualmente o nível dos desafios de acordo com regras de
-    desempenho implementadas no sistema;
--   explorar a integração entre desenvolvimento web e sistemas
-    embarcados.
+- reunir diferentes atividades em uma única interface;
+- oferecer uma navegação simples e centralizada;
+- permitir interação por tela e por controles físicos;
+- ajustar gradualmente o nível dos desafios de acordo com regras de
+  desempenho implementadas no sistema;
+- explorar a integração entre desenvolvimento web e sistemas embarcados.
 
 O projeto é uma solução tecnológica de apoio e **não é um dispositivo
 médico**.
@@ -88,16 +86,16 @@ utilização simples.
 
 ### Objetivos específicos
 
--   Desenvolver uma interface web para apresentar e executar as
-    atividades.
--   Organizar os jogos em módulos JavaScript.
--   Oferecer diferentes tipos de desafios cognitivos.
--   Implementar regras de adaptação de dificuldade.
--   Integrar controles físicos por meio de um ESP32.
--   Utilizar comunicação WebSocket para transmitir comandos entre o
-    hardware e a aplicação.
--   Estruturar uma aplicação que possa ser executada em um tablet ou
-    disponibilizada pelo sistema embarcado.
+- Desenvolver uma interface web para apresentar e executar as
+  atividades.
+- Organizar os jogos em módulos JavaScript.
+- Oferecer diferentes tipos de desafios cognitivos.
+- Implementar regras de adaptação de dificuldade.
+- Integrar controles físicos por meio de um ESP32.
+- Utilizar comunicação WebSocket para transmitir comandos entre o
+  hardware e a aplicação.
+- Estruturar uma aplicação que possa ser executada em um tablet ou
+  disponibilizada pelo sistema embarcado.
 
 ## 🖥️ Visão geral do funcionamento
 
@@ -120,19 +118,19 @@ organização do firmware.
 
 A aplicação foi estruturada para oferecer:
 
--   **Interface principal:** ponto de entrada para a experiência
-    Cogniflux.
--   **Menu de atividades:** acesso às diferentes propostas de jogos.
--   **Módulos independentes:** lógica de cada atividade organizada em
-    arquivos JavaScript.
--   **Elementos visuais próprios:** estilos, ícones e identidade visual
-    do projeto.
--   **Interação por comandos:** suporte previsto para navegação por
-    controles físicos, além da interação pela interface.
--   **Adaptação de dificuldade:** regras que ajustam o desafio a partir
-    do desempenho registrado durante as atividades.
--   **Utilização em tablet:** projeto concebido para uma experiência em
-    tela, incluindo configuração de tela cheia em dispositivos Android.
+- **Interface principal:** ponto de entrada para a experiência
+  Cogniflux.
+- **Menu de atividades:** acesso às diferentes propostas de jogos.
+- **Módulos independentes:** lógica de cada atividade organizada em
+  arquivos JavaScript.
+- **Elementos visuais próprios:** estilos, ícones e identidade visual do
+  projeto.
+- **Interação por comandos:** suporte previsto para navegação por
+  controles físicos, além da interação pela interface.
+- **Adaptação de dificuldade:** regras que ajustam o desafio a partir do
+  desempenho registrado durante as atividades.
+- **Utilização em tablet:** projeto concebido para uma experiência em
+  tela, incluindo configuração de tela cheia em dispositivos Android.
 
 A disponibilidade de comandos físicos depende da execução do firmware
 correspondente e do estabelecimento da comunicação WebSocket.
@@ -143,46 +141,20 @@ A proposta do Cogniflux reúne as 12 atividades abaixo. Os nomes
 identificam as modalidades presentes no projeto; a dinâmica específica
 de cada uma deve ser consultada em seu respectivo módulo JavaScript.
 
-  -----------------------------------------------------------------------
-  Atividade                           Descrição geral da proposta
-  ----------------------------------- -----------------------------------
-  **Objetos**                         Atividade de reconhecimento e
-                                      interação com objetos.
-
-  **Produtos**                        Atividade baseada na identificação
-                                      ou seleção de produtos.
-
-  **Categorias**                      Exercícios de associação e
-                                      organização por categorias.
-
-  **Pares**                           Atividade de identificação ou
-                                      associação de pares.
-
-  **Passos**                          Exercícios envolvendo etapas e
-                                      organização de sequências de ações.
-
-  **Pagamento**                       Situações de interação relacionadas
-                                      a pagamentos.
-
-  **Cálculo**                         Desafios envolvendo operações e
-                                      raciocínio matemático.
-
-  **Sequências**                      Exercícios de identificação ou
-                                      continuação de sequências.
-
-  **Animais**                         Atividade de reconhecimento de
-                                      animais.
-
-  **Cores**                           Atividade de identificação e
-                                      interação com cores.
-
-  **Palavras**                        Exercícios envolvendo palavras e
-                                      memória verbal.
-
-  **Stroop**                          Atividade inspirada no paradigma
-                                      Stroop, envolvendo processamento de
-                                      informações conflitantes.
-  -----------------------------------------------------------------------
+| Atividade      | Descrição geral da proposta                                                                    |
+|:---------------|:-----------------------------------------------------------------------------------------------|
+| **Objetos**    | Atividade de reconhecimento e interação com objetos.                                           |
+| **Produtos**   | Atividade baseada na identificação ou seleção de produtos.                                     |
+| **Categorias** | Exercícios de associação e organização por categorias.                                         |
+| **Pares**      | Atividade de identificação ou associação de pares.                                             |
+| **Passos**     | Exercícios envolvendo etapas e organização de sequências de ações.                             |
+| **Pagamento**  | Situações de interação relacionadas a pagamentos.                                              |
+| **Cálculo**    | Desafios envolvendo operações e raciocínio matemático.                                         |
+| **Sequências** | Exercícios de identificação ou continuação de sequências.                                      |
+| **Animais**    | Atividade de reconhecimento de animais.                                                        |
+| **Cores**      | Atividade de identificação e interação com cores.                                              |
+| **Palavras**   | Exercícios envolvendo palavras e memória verbal.                                               |
+| **Stroop**     | Atividade inspirada no paradigma Stroop, envolvendo processamento de informações conflitantes. |
 
 > **Nota de documentação:** esta tabela apresenta a finalidade geral
 > sugerida pelos nomes das atividades. Regras, conteúdo, critérios de
@@ -195,9 +167,9 @@ de cada uma deve ser consultada em seu respectivo módulo JavaScript.
 O projeto prevê um mecanismo de adaptação baseado em regras de
 desempenho. Os parâmetros informados para a aplicação são:
 
--   **Aumento de dificuldade:** após 3 acertos consecutivos na primeira
-    tentativa.
--   **Redução de dificuldade:** após 2 erros.
+- **Aumento de dificuldade:** após 3 acertos consecutivos na primeira
+  tentativa.
+- **Redução de dificuldade:** após 2 erros.
 
 A intenção é ajustar gradualmente os desafios, evitando manter o usuário
 sempre no mesmo nível de dificuldade.
@@ -215,13 +187,13 @@ comandos à aplicação web por uma conexão WebSocket.
 
 ### Parâmetros de comunicação informados
 
-  Parâmetro                                 Valor
-  ----------------------------------------- ---------------
-  Microcontrolador                          ESP32
-  Protocolo de comunicação                  WebSocket
-  Porta WebSocket                           `81`
-  Endereço padrão informado                 `192.168.4.1`
-  Armazenamento dos arquivos web no ESP32   LittleFS
+| Parâmetro                               | Valor         |
+|:----------------------------------------|:--------------|
+| Microcontrolador                        | ESP32         |
+| Protocolo de comunicação                | WebSocket     |
+| Porta WebSocket                         | `81`          |
+| Endereço padrão informado               | `192.168.4.1` |
+| Armazenamento dos arquivos web no ESP32 | LittleFS      |
 
 O endereço e a porta acima correspondem à configuração informada para o
 projeto. A conexão efetiva depende da configuração e da execução do
@@ -229,21 +201,21 @@ firmware.
 
 ### Mapeamento dos controles físicos
 
-  Pino do ESP32   Função
-  --------------- ----------------
-  GPIO 4          Anterior
-  GPIO 18         Próximo
-  GPIO 15         OK / Confirmar
-  GPIO 16 (RX2)   Início
+| Pino do ESP32 | Função         |
+|:--------------|:---------------|
+| GPIO 4        | Anterior       |
+| GPIO 18       | Próximo        |
+| GPIO 15       | OK / Confirmar |
+| GPIO 16 (RX2) | Início         |
 
 ### Comandos lógicos da interface
 
-  Tecla lógica   Ação
-  -------------- ----------------
-  `1`            Anterior
-  `2`            Próximo
-  `3`            OK / Confirmar
-  `4`            Voltar
+| Tecla lógica | Ação           |
+|:-------------|:---------------|
+| `1`          | Anterior       |
+| `2`          | Próximo        |
+| `3`          | OK / Confirmar |
+| `4`          | Voltar         |
 
 ### Fluxo de interação
 
@@ -265,15 +237,15 @@ e atualizar a interface.
 
 Este repositório contém a aplicação web:
 
--   HTML da interface;
--   estilos CSS;
--   scripts JavaScript;
--   módulos das atividades;
--   recursos visuais.
+- HTML da interface;
+- estilos CSS;
+- scripts JavaScript;
+- módulos das atividades;
+- recursos visuais.
 
-O código do ESP32 --- incluindo firmware, configuração dos pinos,
-servidor WebSocket e disponibilização dos arquivos pelo LittleFS --- é
-mantido em um projeto separado.
+O código do ESP32 — incluindo firmware, configuração dos pinos, servidor
+WebSocket e disponibilização dos arquivos pelo LittleFS — é mantido em
+um projeto separado.
 
 Por isso, clonar este repositório não instala nem grava firmware no
 microcontrolador.
@@ -283,7 +255,7 @@ microcontrolador.
 O diagrama abaixo representa a visão geral da solução e a relação entre
 a interface e o hardware.
 
-``` mermaid
+```mermaid
 flowchart TD
     U[Usuário] --> T[Tablet / Tela do totem]
 
@@ -305,7 +277,7 @@ flowchart TD
 
 ### Fluxo dos botões físicos
 
-``` mermaid
+```mermaid
 flowchart TD
     A[Usuário pressiona um botão] --> B[Entrada GPIO do ESP32]
     B --> C[Firmware identifica o botão]
@@ -325,37 +297,22 @@ flowchart TD
 
 ## 🛠️ Tecnologias
 
-  -----------------------------------------------------------------------
-  Tecnologia                          Aplicação no projeto
-  ----------------------------------- -----------------------------------
-  **HTML5**                           Estrutura da interface web.
-
-  **CSS3**                            Estilização e organização visual.
-
-  **JavaScript**                      Lógica da aplicação, interações e
-                                      atividades.
-
-  **ESP32**                           Microcontrolador utilizado na
-                                      integração física do totem.
-
-  **WebSocket**                       Canal de comunicação entre o
-                                      firmware e a aplicação.
-
-  **LittleFS**                        Sistema de arquivos utilizado para
-                                      disponibilizar os arquivos web no
-                                      ESP32.
-
-  **Git**                             Controle de versão do código.
-
-  **GitHub**                          Hospedagem do repositório e
-                                      histórico de alterações.
-  -----------------------------------------------------------------------
+| Tecnologia     | Aplicação no projeto                                                        |
+|:---------------|:----------------------------------------------------------------------------|
+| **HTML5**      | Estrutura da interface web.                                                 |
+| **CSS3**       | Estilização e organização visual.                                           |
+| **JavaScript** | Lógica da aplicação, interações e atividades.                               |
+| **ESP32**      | Microcontrolador utilizado na integração física do totem.                   |
+| **WebSocket**  | Canal de comunicação entre o firmware e a aplicação.                        |
+| **LittleFS**   | Sistema de arquivos utilizado para disponibilizar os arquivos web no ESP32. |
+| **Git**        | Controle de versão do código.                                               |
+| **GitHub**     | Hospedagem do repositório e histórico de alterações.                        |
 
 ## 📁 Estrutura do repositório
 
 A organização conhecida da aplicação web é:
 
-``` text
+```text
 CogniFlux/
 ├── css/
 │   └── style.css
@@ -392,14 +349,14 @@ CogniFlux/
 
 **Responsabilidades gerais:**
 
--   `index.html`: documento principal da aplicação.
--   `css/`: arquivos de estilo da interface.
--   `icons/`: logotipo e ícones utilizados pela aplicação.
--   `js/`: scripts da aplicação, módulos centrais e atividades.
--   `js/app.js`: arquivo associado à inicialização e ao fluxo principal
-    da aplicação.
--   `js/icones.js`: recursos e funções relacionados aos ícones.
--   `js/nucleo.js` e `js/motores.js`: módulos centrais da aplicação.
+- `index.html`: documento principal da aplicação.
+- `css/`: arquivos de estilo da interface.
+- `icons/`: logotipo e ícones utilizados pela aplicação.
+- `js/`: scripts da aplicação, módulos centrais e atividades.
+- `js/app.js`: arquivo associado à inicialização e ao fluxo principal da
+  aplicação.
+- `js/icones.js`: recursos e funções relacionados aos ícones.
+- `js/nucleo.js` e `js/motores.js`: módulos centrais da aplicação.
 
 Os nomes e a árvore acima refletem a estrutura informada para este
 repositório. Consulte os próprios arquivos para detalhes de
@@ -410,21 +367,21 @@ adicionados.
 
 ### Pré-requisitos
 
--   Git instalado.
--   Navegador web atualizado.
+- Git instalado.
+- Navegador web atualizado.
 
 Não há, nesta documentação, dependências de instalação por gerenciador
 de pacotes identificadas.
 
 ### 1. Clonar o repositório
 
-``` bash
+```bash
 git clone https://github.com/EduardoConceicaoBa/Cogniflux---TCC-.git
 ```
 
 ### 2. Entrar na pasta
 
-``` bash
+```bash
 cd Cogniflux---TCC-
 ```
 
@@ -435,7 +392,7 @@ navegador.
 
 No Windows, também é possível executar:
 
-``` powershell
+```powershell
 Start-Process .\index.html
 ```
 
@@ -446,10 +403,10 @@ servidor pelo comando da extensão.
 
 ### 4. Testar a interface
 
--   Acesse a página inicial.
--   Verifique se os estilos e ícones são carregados.
--   Navegue pelas atividades disponíveis.
--   Teste as interações que não dependem do hardware.
+- Acesse a página inicial.
+- Verifique se os estilos e ícones são carregados.
+- Navegue pelas atividades disponíveis.
+- Teste as interações que não dependem do hardware.
 
 ### 5. Testar a integração física
 
@@ -465,13 +422,13 @@ por si só, não substitui o firmware.
 
 Os parâmetros padrão informados para a aplicação são:
 
-  Configuração            Valor informado
-  ----------------------- ----------------------------------------
-  Quantidade de rodadas   `100`
-  Memória de tabuleiros   `30`
-  Som                     Ativado
-  Voz                     Desativada
-  Tela cheia              Configuração voltada a tablets Android
+| Configuração          | Valor informado                        |
+|:----------------------|:---------------------------------------|
+| Quantidade de rodadas | `100`                                  |
+| Memória de tabuleiros | `30`                                   |
+| Som                   | Ativado                                |
+| Voz                   | Desativada                             |
+| Tela cheia            | Configuração voltada a tablets Android |
 
 Esses valores são referências de configuração do projeto. A
 possibilidade de alteração e o local em que cada parâmetro é definido
@@ -479,54 +436,55 @@ devem ser conferidos na implementação atual.
 
 ## ⚠️ Escopo e limitações
 
--   Este repositório contém somente a aplicação web; o firmware ESP32 é
-    mantido separadamente.
--   A integração física depende do firmware, da configuração de rede e
-    da conexão WebSocket.
--   A execução em navegador sem o hardware pode não disponibilizar os
-    comandos físicos.
--   As regras de adaptação são programadas e não constituem diagnóstico
-    ou avaliação neuropsicológica.
--   O Cogniflux não substitui acompanhamento médico, terapêutico ou de
-    outros profissionais de saúde.
--   A documentação descreve a proposta e os parâmetros informados do
-    projeto; o comportamento efetivo deve ser validado na versão
-    executada.
+- Este repositório contém somente a aplicação web; o firmware ESP32 é
+  mantido separadamente.
+- A integração física depende do firmware, da configuração de rede e da
+  conexão WebSocket.
+- A execução em navegador sem o hardware pode não disponibilizar os
+  comandos físicos.
+- As regras de adaptação são programadas e não constituem diagnóstico ou
+  avaliação neuropsicológica.
+- O Cogniflux não substitui acompanhamento médico, terapêutico ou de
+  outros profissionais de saúde.
+- A documentação descreve a proposta e os parâmetros informados do
+  projeto; o comportamento efetivo deve ser validado na versão
+  executada.
 
 ## 🚀 Possíveis evoluções
 
 Entre as possibilidades de evolução do Cogniflux estão:
 
--   ampliar as opções de acessibilidade e personalização da interface;
--   desenvolver novas atividades e variações de desafios;
--   aprimorar a experiência de uso em diferentes tamanhos de tela;
--   fortalecer o tratamento de falhas e reconexões WebSocket;
--   ampliar os recursos de acompanhamento de desempenho, respeitando a
-    privacidade dos usuários;
--   aprofundar a documentação de instalação, montagem e manutenção do
-    hardware;
--   documentar e versionar separadamente o firmware do ESP32.
+- ampliar as opções de acessibilidade e personalização da interface;
+- desenvolver novas atividades e variações de desafios;
+- aprimorar a experiência de uso em diferentes tamanhos de tela;
+- fortalecer o tratamento de falhas e reconexões WebSocket;
+- ampliar os recursos de acompanhamento de desempenho, respeitando a
+  privacidade dos usuários;
+- aprofundar a documentação de instalação, montagem e manutenção do
+  hardware;
+- documentar e versionar separadamente o firmware do ESP32.
 
 Esses itens representam possibilidades futuras, não necessariamente
 funcionalidades já implementadas.
 
 ## 👥 Créditos
 
-**Cogniflux --- Trabalho de Conclusão de Curso (TCC)**
+**Cogniflux — Trabalho de Conclusão de Curso (TCC)**
 
--   **Integrantes:** preencher com os nomes da equipe.
--   **Instituição:** preencher com o nome da instituição.
--   **Orientação:** preencher com o nome do(a) orientador(a).
--   **Ano:** preencher com o ano de apresentação.
+- **Integrantes:** preencher com os nomes da equipe.
+- **Instituição:** preencher com o nome da instituição.
+- **Orientação:** preencher com o nome do(a) orientador(a).
+- **Ano:** preencher com o ano de apresentação.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+<div align="center">
+
 Desenvolvido como um projeto de tecnologia assistiva, unindo
 desenvolvimento web e sistemas embarcados.
 
-**Cogniflux --- tecnologia e interação a serviço do cuidado.**
-:::
+**Cogniflux — tecnologia e interação a serviço do cuidado.**
+
 
 > **Aviso:** o Cogniflux possui finalidade de apoio tecnológico e
 > estimulação cognitiva. Não é um dispositivo médico, não realiza
