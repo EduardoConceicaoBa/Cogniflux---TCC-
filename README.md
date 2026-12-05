@@ -1,23 +1,5 @@
 # Cogniflux
 
-\<p align="center">
-&#x20; \<img src="icons/logo.jpg" alt="Logo Cogniflux" width="180">
-\</p>
-
-\<h3 align="center">Tecnologia assistiva para apoio à estimulação cognitiva\</h3>
-
-\<p align="center">
-&#x20; Aplicação web interativa integrada a um sistema físico baseado em ESP32
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-Estrutura-E34F26?logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Estrutura-E34F26?logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-Estilização-1572B6?logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Estilização-1572B6?logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-Lógica-F7DF1E?logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Lógica-F7DF1E?logo=javascript\&logoColor=black)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/Hardware-ESP32-E7352C?logo=espressif&logoColor=white](https://img.shields.io/badge/Hardware-ESP32-E7352C?logo=espressif\&logoColor=white)" alt="ESP32">
-&#x20; \<img src="[https://img.shields.io/badge/Comunicação-WebSocket-4353FF](https://img.shields.io/badge/Comunicação-WebSocket-4353FF)" alt="WebSocket">
-\</p>
-
 ---
 
 ## 📑 Sumário
